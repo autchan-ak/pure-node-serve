@@ -1,0 +1,54 @@
+{
+  "name": "pure-node-serve",
+  "version": "1.0.0",
+  "description": "express配合mysql的node服务",
+  "main": "app.js",
+  "scripts": {
+    "dev": "node app",
+    "serve": "nodemon app"
+  },
+  "dependencies": {
+    "body-parser": "^1.20.0",
+    "chalk": "^4.0.0",
+    "cookie-parser": "^1.4.7",
+    "crypto-js": "^4.1.1",
+    "dayjs": "^1.11.13",
+    "dotenv": "^16.0.0",
+    "express": "^4.17.3",
+    "express-jwt": "^6.1.1",
+    "express-session": "^1.18.1",
+    "express-swagger-generator": "^1.1.17",
+    "i18n": "^0.15.1",
+    "install": "^0.13.0",
+    "ioredis": "^5.4.1",
+    "jsonwebtoken": "^8.5.1",
+    "lodash": "^4.17.21",
+    "log4js": "^6.4.4",
+    "mount-routes": "^1.0.8",
+    "multer": "^1.4.4",
+    "mysql2": "^2.3.3",
+    "node-schedule": "^2.1.1",
+    "nodemailer": "^6.9.15",
+    "npm": "^8.6.0",
+    "qcloudsms_js": "^0.1.1",
+    "request": "^2.88.2",
+    "sequelize": "^6.37.4",
+    "snakecase-keys": "^8.0.1",
+    "svg-captcha": "^1.4.0",
+    "tencentcloud-sdk-nodejs": "^4.0.977",
+    "ua-parser-js": "^1.0.39"
+  },
+  "keywords": [
+    "nodejs后台服务"
+  ],
+  "engines": {
+    "node": "^18.18.0 || ^20.9.0 || >=21.1.0",
+    "pnpm": ">=9"
+  },
+  "license": "MIT",
+  "author": {
+    "name": "阿坤",
+    "email": "autchan@163.com",
+    "url": "https://kd-yun.top/"
+  }
+}
