@@ -9,6 +9,13 @@
 - 实现 邮件发送服务
 - 本项目搭配前端项目👉[vue3-admin](https://gitee.com/todpole/vue3-admin.git)
 
+## 预览
+
+[点我查看预览](https://pure.kd-yun.top)
+
+- 账号：admin
+- 密码：admin123
+
 ## 开发环境
 
 - Node.js 版本 >=18.x (推荐：18.19.1)
