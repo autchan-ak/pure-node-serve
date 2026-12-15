@@ -7,7 +7,9 @@
 - 使用 Redis 实现异步任务队列
 - 实现 腾讯云短信服务
 - 实现 邮件发送服务
+- nestjs版本👉[pure-nestjs-serve](https://gitee.com/todpole/pure-nestjs-serve.git)
 - 本项目搭配前端项目👉[vue3-admin](https://gitee.com/todpole/vue3-admin.git)
+
 
 ## 预览
 
